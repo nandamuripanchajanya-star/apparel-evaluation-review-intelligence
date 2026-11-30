@@ -1,0 +1,10 @@
+﻿Garment_ID,Garment_Name,Category,Brand,Size_Label
+G01,Cotton T-shirt,T-shirt,Nike,M
+G02,Printed T-shirt,T-shirt,Unknown,L
+G03,Plain T-shirt,T-shirt,H&M,M
+G04,Formal shirt,Shirt,Allen Solly,M
+G05,Casual shirt,Shirt,Unknown,L
+G06,Checked shirt,Shirt,Peter England,M
+G07,Blue jeans,Trousers,Levi's,32
+G08,Black trousers,Trousers,Unknown,32
+G09,Casual trousers,Trousers,H&M,34

@@ -1,0 +1,28 @@
+﻿Response_ID,Participant_ID,Garment_ID,Physically_Tried,Fit_Rating,Comfort_Rating,Fabric_Feel_Rating,What_Liked,Improvement_Suggestion,Would_Recommend,Overall_Rating
+REV001,P01,G01,Yes,4,3,4,The texture,Fit can be improved,Yes,3.5
+REV002,P01,G04,Yes,4,4,4,The fit is excellent,Collar,Yes,4
+REV003,P01,G07,Yes,4,4,4,Hip fit is good,Nothing,Yes,4
+REV004,P02,G02,Yes,3.5,3,3,The print,Fabric,Maybe,3.5
+REV005,P02,G05,Yes,4,3.5,3.5,Fit,Comfort,Yes,4
+REV006,P02,G08,Yes,3.5,4,3,Fit,Length,Maybe,4
+REV007,P03,G03,Yes,4,3,4,The texture,Fit can be improved,Yes,3.5
+REV008,P03,G06,Yes,4,4,4,The fit is excellent,Collar,Yes,4
+REV009,P03,G09,Yes,4,4,4,Hip fit is good,Nothing,Yes,4
+REV010,P04,G01,Yes,3.5,3,3,The print,Fabric,Maybe,3.5
+REV011,P04,G05,Yes,4,3.5,3.5,Fit,Comfort,Yes,4
+REV012,P04,G09,Yes,3.5,4,3,Fit,Length,Maybe,4
+REV013,P05,G02,Yes,3.5,3,3,The print,Fabric,Maybe,3.5
+REV014,P05,G06,Yes,4,4,4,The fit is excellent,Collar,Yes,4
+REV015,P05,G07,Yes,4,4,4,Hip fit is good,Nothing,Yes,4
+REV016,P06,G03,Yes,4,3,3,Colour,Comfort of the fabric,Maybe,3.5
+REV017,P06,G04,Yes,4,4,4,The fit,Fabric,Yes,4
+REV018,P06,G08,Yes,4,4,4,All,Nothing,Yes,4.5
+REV019,P07,G01,Yes,3,3.5,4,Fabric,Fit near shoulder,Maybe,3.5
+REV020,P07,G06,Yes,4,4,4,All,Nothing,Yes,4.5
+REV021,P07,G08,Yes,4,4,4,Fit,Nothing,Yes,4.5
+REV022,P08,G02,Yes,3,4,3,Comfort,Fabric,Maybe,3
+REV023,P08,G04,Yes,4,4,4,All,Nothing,Yes,4.5
+REV024,P08,G09,Yes,3.5,4,4,Fabric,Fit,Yes,4
+REV025,P09,G03,Yes,4,3,3,Colour,Comfort of the fabric,Maybe,3.5
+REV026,P09,G05,Yes,3.5,3,2.5,Fit,Fabric,Maybe,3.5
+REV027,P09,G07,Yes,4,4,4,All,Nothing,Yes,4

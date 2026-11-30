@@ -1,0 +1,10 @@
+﻿Garment_ID,Garment_Name,Category,Brand,Size_Label,Fit_Rating,Comfort_Rating,Fabric_Feel_Rating,Overall_Rating,Review_Quality_Average
+G01,Cotton T-shirt,T-shirt,Nike,M,3.5,3.17,3.67,3.5,3.58
+G02,Printed T-shirt,T-shirt,Unknown,L,3.33,3.33,3,3.33,3
+G03,Plain T-shirt,T-shirt,H&M,M,4,3,3.33,3.5,3.67
+G04,Formal shirt,Shirt,Allen Solly,M,4,4,4,4.17,3.08
+G05,Casual shirt,Shirt,Unknown,L,3.83,3.33,3.17,3.83,3
+G06,Checked shirt,Shirt,Peter England,M,4,4,4,4.17,3.25
+G07,Blue jeans,Trousers,Levi's,32,4,4,4,4,3.75
+G08,Black trousers,Trousers,Unknown,32,3.83,4,3.67,4.33,3.25
+G09,Casual trousers,Trousers,H&M,34,3.67,4,3.67,4,3.67
